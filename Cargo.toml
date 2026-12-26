@@ -23,7 +23,7 @@ schemars = { version = "1", features = ["derive"] }
 # was renamed to mcp-cli-core while retaining the `mcp_cli` Rust library name,
 # so source imports stay stable. Pin the reviewed package generation; consuming
 # flakes rewrite it to a path dependency for sandbox-pure builds.
-mcp-cli = { package = "mcp-cli-core", git = "https://github.com/harryaskham/mcp-cli", rev = "81e55235df7d7335d4dc7bd1095131246d157a2a" }
+mcp-cli = { package = "mcp-cli-core", git = "https://github.com/harryaskham/mcp-cli", rev = "453c6468fa00c84423bf1697a4d4a67cda7a6256" }
 # HTTP client for the webhook reporting strategy. Mirrors updatable-cli's choice
 # so the ecosystem shares one TLS stack.
 ureq = { version = "2.10", default-features = false, features = ["tls", "json"], optional = true }

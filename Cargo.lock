@@ -207,7 +207,7 @@ checksum = "953f07c43838f8e6f9758cab68bf5bed85465e7587ebe0b823f1bcd81978ad3a"
 [[package]]
 name = "mcp-cli-core"
 version = "0.0.1"
-source = "git+https://github.com/harryaskham/mcp-cli?rev=81e55235df7d7335d4dc7bd1095131246d157a2a#81e55235df7d7335d4dc7bd1095131246d157a2a"
+source = "git+https://github.com/harryaskham/mcp-cli?rev=453c6468fa00c84423bf1697a4d4a67cda7a6256#453c6468fa00c84423bf1697a4d4a67cda7a6256"
 dependencies = [
  "schemars",
  "serde",
