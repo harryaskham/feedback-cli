@@ -14,7 +14,7 @@
     # or GitHub token required, so this builds on secretless CI runners
     # without any credential setup.
     mcp-cli = {
-      url = "git+https://github.com/harryaskham/mcp-cli?rev=81e55235df7d7335d4dc7bd1095131246d157a2a";
+      url = "git+https://github.com/harryaskham/mcp-cli?rev=453c6468fa00c84423bf1697a4d4a67cda7a6256";
       flake = false;
     };
   };
